@@ -1,0 +1,50 @@
+{
+  "id": "house",
+  "title": "House",
+  "symbol": "house.fill",
+  "tint": "#E24B4A",
+  "difficulty": "medium",
+  "steps": [
+    {
+      "hint": "Trace the walls",
+      "audioCue": "trace_box",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.30, "y": 0.45}, {"x": 0.70, "y": 0.45},
+          {"x": 0.70, "y": 0.80}, {"x": 0.30, "y": 0.80}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the pointy roof",
+      "audioCue": "trace_line",
+      "guide": {
+        "closed": false,
+        "points": [{"x": 0.28, "y": 0.46}, {"x": 0.50, "y": 0.25}, {"x": 0.72, "y": 0.46}]
+      }
+    },
+    {
+      "hint": "Trace the door",
+      "audioCue": "trace_line",
+      "guide": {
+        "closed": false,
+        "points": [
+          {"x": 0.45, "y": 0.80}, {"x": 0.45, "y": 0.62},
+          {"x": 0.55, "y": 0.62}, {"x": 0.55, "y": 0.80}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the window",
+      "audioCue": "trace_box",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.34, "y": 0.55}, {"x": 0.42, "y": 0.55},
+          {"x": 0.42, "y": 0.63}, {"x": 0.34, "y": 0.63}
+        ]
+      }
+    }
+  ]
+}

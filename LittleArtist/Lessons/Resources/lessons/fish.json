@@ -1,0 +1,45 @@
+{
+  "id": "fish",
+  "title": "Fish",
+  "symbol": "fish.fill",
+  "tint": "#378ADD",
+  "difficulty": "medium",
+  "steps": [
+    {
+      "hint": "Trace the fish body",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.67, "y": 0.50}, {"x": 0.64, "y": 0.565}, {"x": 0.56, "y": 0.613},
+          {"x": 0.45, "y": 0.63}, {"x": 0.34, "y": 0.613}, {"x": 0.26, "y": 0.565},
+          {"x": 0.23, "y": 0.50}, {"x": 0.26, "y": 0.435}, {"x": 0.34, "y": 0.387},
+          {"x": 0.45, "y": 0.37}, {"x": 0.56, "y": 0.387}, {"x": 0.64, "y": 0.435}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the tail",
+      "audioCue": "trace_line",
+      "guide": {
+        "closed": false,
+        "points": [
+          {"x": 0.67, "y": 0.50}, {"x": 0.83, "y": 0.40},
+          {"x": 0.83, "y": 0.60}, {"x": 0.67, "y": 0.50}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the little eye",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.35, "y": 0.47}, {"x": 0.336, "y": 0.491}, {"x": 0.32, "y": 0.50},
+          {"x": 0.304, "y": 0.491}, {"x": 0.29, "y": 0.47}, {"x": 0.304, "y": 0.449},
+          {"x": 0.32, "y": 0.44}, {"x": 0.336, "y": 0.449}
+        ]
+      }
+    }
+  ]
+}

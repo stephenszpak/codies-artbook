@@ -1,0 +1,53 @@
+name: LittleArtist
+options:
+  bundleIdPrefix: com.sszpakdev
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    DEVELOPMENT_TEAM: "Q8GLK4374Z"  # replace with your 10-char team ID
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  LittleArtist:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: LittleArtist
+        excludes:
+          - "Lessons/Resources/lessons"
+      - path: LittleArtist/Lessons/Resources/lessons
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sszpakdev.littleartist.app
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: "YES"
+        INFOPLIST_KEY_UIRequiresFullScreen: "YES"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: "YES"
+
+  LittleArtistTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: LittleArtistTests
+    dependencies:
+      - target: LittleArtist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sszpakdev.littleartist.app.tests
+        GENERATE_INFOPLIST_FILE: "YES"

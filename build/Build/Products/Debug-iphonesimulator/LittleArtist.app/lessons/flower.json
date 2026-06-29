@@ -1,0 +1,73 @@
+{
+  "id": "flower",
+  "title": "Flower",
+  "symbol": "camera.macro",
+  "tint": "#D4537E",
+  "difficulty": "medium",
+  "steps": [
+    {
+      "hint": "Trace the top petal",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.57, "y": 0.24}, {"x": 0.549, "y": 0.289}, {"x": 0.50, "y": 0.31},
+          {"x": 0.451, "y": 0.289}, {"x": 0.43, "y": 0.24}, {"x": 0.451, "y": 0.191},
+          {"x": 0.50, "y": 0.17}, {"x": 0.549, "y": 0.191}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the right petal",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.73, "y": 0.40}, {"x": 0.709, "y": 0.449}, {"x": 0.66, "y": 0.47},
+          {"x": 0.611, "y": 0.449}, {"x": 0.59, "y": 0.40}, {"x": 0.611, "y": 0.351},
+          {"x": 0.66, "y": 0.33}, {"x": 0.709, "y": 0.351}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the bottom petal",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.57, "y": 0.56}, {"x": 0.549, "y": 0.609}, {"x": 0.50, "y": 0.63},
+          {"x": 0.451, "y": 0.609}, {"x": 0.43, "y": 0.56}, {"x": 0.451, "y": 0.511},
+          {"x": 0.50, "y": 0.49}, {"x": 0.549, "y": 0.511}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the left petal",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.41, "y": 0.40}, {"x": 0.389, "y": 0.449}, {"x": 0.34, "y": 0.47},
+          {"x": 0.291, "y": 0.449}, {"x": 0.27, "y": 0.40}, {"x": 0.291, "y": 0.351},
+          {"x": 0.34, "y": 0.33}, {"x": 0.389, "y": 0.351}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the middle",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.58, "y": 0.40}, {"x": 0.54, "y": 0.469}, {"x": 0.46, "y": 0.469},
+          {"x": 0.42, "y": 0.40}, {"x": 0.46, "y": 0.331}, {"x": 0.54, "y": 0.331}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the stem",
+      "audioCue": "trace_line",
+      "guide": { "closed": false, "points": [{"x": 0.50, "y": 0.62}, {"x": 0.50, "y": 0.88}] }
+    }
+  ]
+}

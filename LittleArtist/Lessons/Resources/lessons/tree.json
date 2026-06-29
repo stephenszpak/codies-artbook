@@ -1,0 +1,33 @@
+{
+  "id": "tree",
+  "title": "Tree",
+  "symbol": "tree.fill",
+  "tint": "#1D9E75",
+  "difficulty": "easy",
+  "steps": [
+    {
+      "hint": "Trace the tree trunk",
+      "audioCue": "trace_box",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.44, "y": 0.90}, {"x": 0.44, "y": 0.55},
+          {"x": 0.56, "y": 0.55}, {"x": 0.56, "y": 0.90}
+        ]
+      }
+    },
+    {
+      "hint": "Trace the big round leaves",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.72, "y": 0.36}, {"x": 0.69, "y": 0.47}, {"x": 0.61, "y": 0.55},
+          {"x": 0.50, "y": 0.58}, {"x": 0.39, "y": 0.55}, {"x": 0.31, "y": 0.47},
+          {"x": 0.28, "y": 0.36}, {"x": 0.31, "y": 0.25}, {"x": 0.39, "y": 0.17},
+          {"x": 0.50, "y": 0.14}, {"x": 0.61, "y": 0.17}, {"x": 0.69, "y": 0.25}
+        ]
+      }
+    }
+  ]
+}

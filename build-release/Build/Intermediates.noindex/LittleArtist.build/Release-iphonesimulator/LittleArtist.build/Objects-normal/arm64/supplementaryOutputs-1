@@ -1,0 +1,12 @@
+{
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Feedback/CelebrationView.swift" : {
+    "abi-baseline-json" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist.abi.json",
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist-primary.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist-primary.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist-primary.dia",
+    "objc-header" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist-Swift.h",
+    "swiftdoc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist.swiftdoc",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist.swiftmodule",
+    "swiftsourceinfo" : "/Users/stephenszpak/workspace-2026/codies-artbook/build-release/Build/Intermediates.noindex/LittleArtist.build/Release-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist.swiftsourceinfo"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "balloon",
+  "title": "Balloon",
+  "symbol": "balloon.fill",
+  "tint": "#E24B4A",
+  "difficulty": "easy",
+  "steps": [
+    {
+      "hint": "Trace the round balloon",
+      "audioCue": "trace_circle",
+      "guide": {
+        "closed": true,
+        "points": [
+          {"x": 0.64, "y": 0.40}, {"x": 0.621, "y": 0.49}, {"x": 0.57, "y": 0.556},
+          {"x": 0.50, "y": 0.58}, {"x": 0.43, "y": 0.556}, {"x": 0.379, "y": 0.49},
+          {"x": 0.36, "y": 0.40}, {"x": 0.379, "y": 0.31}, {"x": 0.43, "y": 0.244},
+          {"x": 0.50, "y": 0.22}, {"x": 0.57, "y": 0.244}, {"x": 0.621, "y": 0.31}
+        ]
+      }
+    },
+    {
+      "hint": "Draw the wiggly string",
+      "audioCue": "trace_line",
+      "guide": {
+        "closed": false,
+        "points": [
+          {"x": 0.50, "y": 0.58}, {"x": 0.46, "y": 0.68}, {"x": 0.54, "y": 0.78}, {"x": 0.50, "y": 0.88}
+        ]
+      }
+    }
+  ]
+}
