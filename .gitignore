@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user data (never share these)
+xcuserdata/
+*.xcuserstate
+*.xcscheme
+xcschememanagement.plist
+
+# Build output
+build/
+build-release/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Fastlane
+fastlane/report.xml
+fastlane/screenshots
+fastlane/test_output
+
+# CocoaPods (not used, but just in case)
+Pods/
