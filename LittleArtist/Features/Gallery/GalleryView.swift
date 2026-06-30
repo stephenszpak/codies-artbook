@@ -67,6 +67,7 @@ private struct DrawingDetail: View {
     let drawing: SavedDrawing
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var modelContext
+    @State private var showColoring = false
 
     var body: some View {
         NavigationStack {
@@ -88,6 +89,21 @@ private struct DrawingDetail: View {
                         modelContext.delete(drawing)
                         dismiss()
                     } label: { Image(systemName: "trash") }
+                }
+                if drawing.outlineData != nil {
+                    ToolbarItem(placement: .bottomBar) {
+                        Button {
+                            showColoring = true
+                        } label: {
+                            Label("Color It", systemImage: "paintbrush.fill")
+                                .font(.system(size: 17, weight: .semibold, design: .rounded))
+                        }
+                    }
+                }
+            }
+            .sheet(isPresented: $showColoring) {
+                if let outline = drawing.outlineData, let img = UIImage(data: outline) {
+                    ColoringView(outlineImage: img, title: drawing.lessonTitle)
                 }
             }
         }

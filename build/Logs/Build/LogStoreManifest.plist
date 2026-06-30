@@ -6,48 +6,6 @@
 	<integer>12</integer>
 	<key>logs</key>
 	<dict>
-		<key>834C670D-EFDC-4E25-BB0E-8C54A40BF7F4</key>
-		<dict>
-			<key>className</key>
-			<string>IDECommandLineBuildLog</string>
-			<key>documentTypeString</key>
-			<string>&lt;nil&gt;</string>
-			<key>domainType</key>
-			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
-			<key>fileName</key>
-			<string>834C670D-EFDC-4E25-BB0E-8C54A40BF7F4.xcactivitylog</string>
-			<key>hasPrimaryLog</key>
-			<true/>
-			<key>primaryObservable</key>
-			<dict>
-				<key>highLevelStatus</key>
-				<string>S</string>
-				<key>totalNumberOfAnalyzerIssues</key>
-				<integer>0</integer>
-				<key>totalNumberOfErrors</key>
-				<integer>0</integer>
-				<key>totalNumberOfTestFailures</key>
-				<integer>0</integer>
-				<key>totalNumberOfWarnings</key>
-				<integer>0</integer>
-			</dict>
-			<key>schemeIdentifier-containerName</key>
-			<string>LittleArtist project</string>
-			<key>schemeIdentifier-schemeName</key>
-			<string>LittleArtist</string>
-			<key>schemeIdentifier-sharedScheme</key>
-			<integer>1</integer>
-			<key>signature</key>
-			<string>Testing project LittleArtist with scheme LittleArtist</string>
-			<key>timeStartedRecording</key>
-			<real>804436937.08098996</real>
-			<key>timeStoppedRecording</key>
-			<real>804436941.06756198</real>
-			<key>title</key>
-			<string>Testing project LittleArtist with scheme LittleArtist</string>
-			<key>uniqueIdentifier</key>
-			<string>834C670D-EFDC-4E25-BB0E-8C54A40BF7F4</string>
-		</dict>
 		<key>A6CA3395-380A-4A82-8B4C-E0F91312162E</key>
 		<dict>
 			<key>className</key>

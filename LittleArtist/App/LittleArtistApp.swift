@@ -7,6 +7,6 @@ struct LittleArtistApp: App {
         WindowGroup {
             RootView()
         }
-        .modelContainer(for: [SavedDrawing.self, RewardState.self])
+        .modelContainer(for: SavedDrawing.self)
     }
 }

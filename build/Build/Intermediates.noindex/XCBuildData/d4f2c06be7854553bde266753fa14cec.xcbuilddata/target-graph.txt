@@ -1,2 +1,0 @@
-Target dependency graph (1 target)
-Target 'LittleArtist' in project 'LittleArtist' (no dependencies)

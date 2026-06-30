@@ -11,12 +11,16 @@ final class SavedDrawing {
     var createdAt: Date
     /// PNG of the child's strokes on a white page.
     @Attribute(.externalStorage) var imageData: Data
+    /// PNG of the lesson's guide paths as black outlines; nil for free-draw saves and coloring saves.
+    @Attribute(.externalStorage) var outlineData: Data?
 
-    init(lessonID: String, lessonTitle: String, stars: Int, imageData: Data, createdAt: Date = .now) {
+    init(lessonID: String, lessonTitle: String, stars: Int, imageData: Data,
+         outlineData: Data? = nil, createdAt: Date = .now) {
         self.lessonID = lessonID
         self.lessonTitle = lessonTitle
         self.stars = stars
         self.imageData = imageData
+        self.outlineData = outlineData
         self.createdAt = createdAt
     }
 }

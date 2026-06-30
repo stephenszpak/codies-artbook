@@ -7,12 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		044FF4A9FC746B5A2335F38C /* ColoringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1A7E18D2599B8C433752E5 /* ColoringView.swift */; };
 		06D833A3C8BD2C9D3D2B2C42 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CD4E458C7E5C8D3FE5985C3 /* SettingsView.swift */; };
 		0858FDBF6913E98C16140F6F /* ParentGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDFD7506B06334B007D08023 /* ParentGate.swift */; };
+		101289FF8DA26B959AB7361D /* SVGRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAAFC3A7CC68F209E914A627 /* SVGRenderer.swift */; };
 		18689393C77E6C1C2A7CEB96 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDBFF151CB1DE1D1D0BFDA7E /* RootView.swift */; };
-		19D93072FD52FCEDCF05CCF8 /* StickerBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DAE5B2DF472E93BF9ED528A /* StickerBookView.swift */; };
 		1C43CA6278BB534EFF84D3C8 /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9122277B6DBC1184755A8405 /* SoundPlayer.swift */; };
-		1C5E7B660992D242D0F04B2B /* LessonLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECB2BD5AE6DEECCE1FE3994 /* LessonLibrary.swift */; };
 		1CD900B57763E0355457070F /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE2EB0D1BC4A780319583A0 /* Palette.swift */; };
 		1F76108BDF5C5CCB82999ADE /* FreeDrawView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC1CCC9AEE59070377C5088A /* FreeDrawView.swift */; };
 		220B87296C8F0435EF9DE779 /* ContentUnavailablePlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A29B7EE7352B6CEC0CA1AD20 /* ContentUnavailablePlaceholder.swift */; };
@@ -20,22 +20,18 @@
 		36A37D962399DACCB1069551 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 584EF173B59C149A6E529DBD /* Assets.xcassets */; };
 		4BA322235F6B0C3DF6640E67 /* DrawingCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C7C84BC79374E908861CEC /* DrawingCanvasView.swift */; };
 		4BE21591A4D8F61F41D1979D /* StrokePathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A25CC99459CA8FAFB06970 /* StrokePathTests.swift */; };
-		530A0B9187BCF75EF4CEE99F /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BB939C95443865D07AE446 /* Lesson.swift */; };
 		628E7D3C80C5F036D06F102A /* RewardStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F7EDE91F84662A89C3E854 /* RewardStateTests.swift */; };
 		65F8AB2050160568DE827041 /* SavedDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4FF903EE706F8981BEA3D03 /* SavedDrawing.swift */; };
+		6B2DB75D0F99090C8C32E9CE /* AnthropicClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004DCA004D38D52875135006 /* AnthropicClient.swift */; };
+		6B7C5D80201E6159293E769D /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 990D27B4A0545EEE98482D49 /* Secrets.swift */; };
 		79AADB65626ED94A15BA31FA /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 590086DBFD55D12F90053E3A /* Haptics.swift */; };
-		7AC2F8C39F3A805768914CC2 /* lessons in Resources */ = {isa = PBXBuildFile; fileRef = AC136A1323C7C580A7335158 /* lessons */; };
 		8733A74E81449AC59911BC76 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0608563343A2BC70596B8581 /* HomeView.swift */; };
-		91E401A6911910D17A61D7E9 /* CelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 199FA16E723F5F3E5232EFC2 /* CelebrationView.swift */; };
-		964B174C65D03DD0B0FF29F4 /* TraceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FF2A1E3FEE3017CE901BEB8 /* TraceEngine.swift */; };
 		9AE51E094DA4F320AA654219 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F2607EC34EE857FDEE0BC07 /* GalleryView.swift */; };
-		B62601D5803CD12D45F8C5DF /* TraceCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0494E71ABFC18C8F84ED2AEA /* TraceCanvasView.swift */; };
 		C79017451067EFC0CEC3C6FD /* DrawingRenderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C3703C7AE5664CD9F6801C /* DrawingRenderTests.swift */; };
-		CA58F951CD86DF8819C097D1 /* RewardState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A9EA27D282CBDB0E5563F96 /* RewardState.swift */; };
-		CD69BAC63B05D385EB04301A /* StrokePath.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC23957F6D5D7F10136A7292 /* StrokePath.swift */; };
 		D40FC9AC6D068474A177DBB7 /* LittleArtistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5B74181AEDC36CFC4D13F4 /* LittleArtistApp.swift */; };
 		D77029AF72E02AC3D80B4FAE /* Stroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 971A05383435E2AE716A0379 /* Stroke.swift */; };
-		DD5902FE3BD0E4857ED9BCCF /* LessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82507FE11F3C066F2E06C9C7 /* LessonView.swift */; };
+		E4A024D8F35C703A60BD7C0F /* DisableSwipeBack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85F873CF406133C1FFC28AE6 /* DisableSwipeBack.swift */; };
+		F184AAB87F6D361F9D61907C /* ColoringSheetPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A83C1BA8498E604837AC6066 /* ColoringSheetPickerView.swift */; };
 		FF1BF3862F929F24F276E29D /* TraceEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7CF02A17BF8B1CEB5E1CB7A /* TraceEngineTests.swift */; };
 /* End PBXBuildFile section */
 
@@ -50,35 +46,31 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0494E71ABFC18C8F84ED2AEA /* TraceCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraceCanvasView.swift; sourceTree = "<group>"; };
+		004DCA004D38D52875135006 /* AnthropicClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnthropicClient.swift; sourceTree = "<group>"; };
 		0608563343A2BC70596B8581 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		0F2607EC34EE857FDEE0BC07 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
-		0FF2A1E3FEE3017CE901BEB8 /* TraceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraceEngine.swift; sourceTree = "<group>"; };
-		199FA16E723F5F3E5232EFC2 /* CelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelebrationView.swift; sourceTree = "<group>"; };
-		1DAE5B2DF472E93BF9ED528A /* StickerBookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerBookView.swift; sourceTree = "<group>"; };
 		23C3703C7AE5664CD9F6801C /* DrawingRenderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingRenderTests.swift; sourceTree = "<group>"; };
 		2A5B74181AEDC36CFC4D13F4 /* LittleArtistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LittleArtistApp.swift; sourceTree = "<group>"; };
 		3357981FA3FF6DAD1718DC72 /* LittleArtist.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LittleArtist.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3CD4E458C7E5C8D3FE5985C3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		49A25CC99459CA8FAFB06970 /* StrokePathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokePathTests.swift; sourceTree = "<group>"; };
-		4ECB2BD5AE6DEECCE1FE3994 /* LessonLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonLibrary.swift; sourceTree = "<group>"; };
 		50B0EAF8D4E13DC5C91A7291 /* StrokeCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeCanvas.swift; sourceTree = "<group>"; };
 		584EF173B59C149A6E529DBD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		590086DBFD55D12F90053E3A /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		6E1A7E18D2599B8C433752E5 /* ColoringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColoringView.swift; sourceTree = "<group>"; };
 		76D3DE483297D1E09C542C9E /* LittleArtistTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LittleArtistTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		82507FE11F3C066F2E06C9C7 /* LessonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonView.swift; sourceTree = "<group>"; };
-		8A9EA27D282CBDB0E5563F96 /* RewardState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardState.swift; sourceTree = "<group>"; };
+		85F873CF406133C1FFC28AE6 /* DisableSwipeBack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisableSwipeBack.swift; sourceTree = "<group>"; };
 		9122277B6DBC1184755A8405 /* SoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlayer.swift; sourceTree = "<group>"; };
 		971A05383435E2AE716A0379 /* Stroke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stroke.swift; sourceTree = "<group>"; };
+		990D27B4A0545EEE98482D49 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
 		A29B7EE7352B6CEC0CA1AD20 /* ContentUnavailablePlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentUnavailablePlaceholder.swift; sourceTree = "<group>"; };
-		AC136A1323C7C580A7335158 /* lessons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lessons; path = LittleArtist/Lessons/Resources/lessons; sourceTree = SOURCE_ROOT; };
+		A83C1BA8498E604837AC6066 /* ColoringSheetPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColoringSheetPickerView.swift; sourceTree = "<group>"; };
 		B7CF02A17BF8B1CEB5E1CB7A /* TraceEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraceEngineTests.swift; sourceTree = "<group>"; };
 		B9C7C84BC79374E908861CEC /* DrawingCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingCanvasView.swift; sourceTree = "<group>"; };
-		BC23957F6D5D7F10136A7292 /* StrokePath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokePath.swift; sourceTree = "<group>"; };
 		BEE2EB0D1BC4A780319583A0 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
 		D6F7EDE91F84662A89C3E854 /* RewardStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardStateTests.swift; sourceTree = "<group>"; };
-		E2BB939C95443865D07AE446 /* Lesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
 		E4FF903EE706F8981BEA3D03 /* SavedDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedDrawing.swift; sourceTree = "<group>"; };
+		EAAFC3A7CC68F209E914A627 /* SVGRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SVGRenderer.swift; sourceTree = "<group>"; };
 		FC1CCC9AEE59070377C5088A /* FreeDrawView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeDrawView.swift; sourceTree = "<group>"; };
 		FDBFF151CB1DE1D1D0BFDA7E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		FDFD7506B06334B007D08023 /* ParentGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentGate.swift; sourceTree = "<group>"; };
@@ -93,33 +85,26 @@
 			path = Gallery;
 			sourceTree = "<group>";
 		};
-		0600DB5AAFE98F9C8B10AE33 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				AC136A1323C7C580A7335158 /* lessons */,
-			);
-			path = Resources;
-			sourceTree = "<group>";
-		};
-		072EAFE379C1934E0D806276 /* Rewards */ = {
-			isa = PBXGroup;
-			children = (
-				1DAE5B2DF472E93BF9ED528A /* StickerBookView.swift */,
-			);
-			path = Rewards;
-			sourceTree = "<group>";
-		};
 		09FFB9120FF0A443BE116349 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				E38BBDB01B9D18844C8FFD15 /* Coloring */,
 				C00B09F8E8472E2CF2D795A5 /* FreeDraw */,
 				05750CAE57C87A0E1406B151 /* Gallery */,
 				CA28F3D6DF1B664D09AB7B44 /* Home */,
-				3413912CF8248B250D7AFE2A /* Lesson */,
-				072EAFE379C1934E0D806276 /* Rewards */,
 				2FAABF89448FA179BDFAD831 /* Settings */,
 			);
 			path = Features;
+			sourceTree = "<group>";
+		};
+		25EF34DBF60EEF1FDD93A45E /* API */ = {
+			isa = PBXGroup;
+			children = (
+				004DCA004D38D52875135006 /* AnthropicClient.swift */,
+				990D27B4A0545EEE98482D49 /* Secrets.swift */,
+				EAAFC3A7CC68F209E914A627 /* SVGRenderer.swift */,
+			);
+			path = API;
 			sourceTree = "<group>";
 		};
 		2FAABF89448FA179BDFAD831 /* Settings */ = {
@@ -128,16 +113,6 @@
 				3CD4E458C7E5C8D3FE5985C3 /* SettingsView.swift */,
 			);
 			path = Settings;
-			sourceTree = "<group>";
-		};
-		3413912CF8248B250D7AFE2A /* Lesson */ = {
-			isa = PBXGroup;
-			children = (
-				82507FE11F3C066F2E06C9C7 /* LessonView.swift */,
-				0494E71ABFC18C8F84ED2AEA /* TraceCanvasView.swift */,
-				0FF2A1E3FEE3017CE901BEB8 /* TraceEngine.swift */,
-			);
-			path = Lesson;
 			sourceTree = "<group>";
 		};
 		3AC7D2B332F5BFCA7FC24720 /* Drawing */ = {
@@ -153,7 +128,6 @@
 		4FF5A57AAAAA5CA8E072ECDE /* Feedback */ = {
 			isa = PBXGroup;
 			children = (
-				199FA16E723F5F3E5232EFC2 /* CelebrationView.swift */,
 				590086DBFD55D12F90053E3A /* Haptics.swift */,
 				9122277B6DBC1184755A8405 /* SoundPlayer.swift */,
 			);
@@ -182,10 +156,7 @@
 		785389A357DA85B524D05E45 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				E2BB939C95443865D07AE446 /* Lesson.swift */,
-				8A9EA27D282CBDB0E5563F96 /* RewardState.swift */,
 				E4FF903EE706F8981BEA3D03 /* SavedDrawing.swift */,
-				BC23957F6D5D7F10136A7292 /* StrokePath.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -211,6 +182,7 @@
 			isa = PBXGroup;
 			children = (
 				A29B7EE7352B6CEC0CA1AD20 /* ContentUnavailablePlaceholder.swift */,
+				85F873CF406133C1FFC28AE6 /* DisableSwipeBack.swift */,
 				BEE2EB0D1BC4A780319583A0 /* Palette.swift */,
 			);
 			path = Design;
@@ -244,12 +216,12 @@
 		E019C1CB64B2670499CAE8F7 /* LittleArtist */ = {
 			isa = PBXGroup;
 			children = (
+				25EF34DBF60EEF1FDD93A45E /* API */,
 				F8867543C485F8E8A5B8F283 /* App */,
 				ACF2E01A81EDB25E50A9313A /* Design */,
 				3AC7D2B332F5BFCA7FC24720 /* Drawing */,
 				09FFB9120FF0A443BE116349 /* Features */,
 				4FF5A57AAAAA5CA8E072ECDE /* Feedback */,
-				E838782349B27EEDF4AA3B64 /* Lessons */,
 				785389A357DA85B524D05E45 /* Models */,
 				A10FD959E603857016B51197 /* Resources */,
 				6F5164CD0B49B181A88DAD40 /* Safety */,
@@ -257,13 +229,13 @@
 			path = LittleArtist;
 			sourceTree = "<group>";
 		};
-		E838782349B27EEDF4AA3B64 /* Lessons */ = {
+		E38BBDB01B9D18844C8FFD15 /* Coloring */ = {
 			isa = PBXGroup;
 			children = (
-				4ECB2BD5AE6DEECCE1FE3994 /* LessonLibrary.swift */,
-				0600DB5AAFE98F9C8B10AE33 /* Resources */,
+				A83C1BA8498E604837AC6066 /* ColoringSheetPickerView.swift */,
+				6E1A7E18D2599B8C433752E5 /* ColoringView.swift */,
 			);
-			path = Lessons;
+			path = Coloring;
 			sourceTree = "<group>";
 		};
 		F8867543C485F8E8A5B8F283 /* App */ = {
@@ -359,7 +331,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				36A37D962399DACCB1069551 /* Assets.xcassets in Resources */,
-				7AC2F8C39F3A805768914CC2 /* lessons in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -381,30 +352,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				91E401A6911910D17A61D7E9 /* CelebrationView.swift in Sources */,
+				6B2DB75D0F99090C8C32E9CE /* AnthropicClient.swift in Sources */,
+				F184AAB87F6D361F9D61907C /* ColoringSheetPickerView.swift in Sources */,
+				044FF4A9FC746B5A2335F38C /* ColoringView.swift in Sources */,
 				220B87296C8F0435EF9DE779 /* ContentUnavailablePlaceholder.swift in Sources */,
+				E4A024D8F35C703A60BD7C0F /* DisableSwipeBack.swift in Sources */,
 				4BA322235F6B0C3DF6640E67 /* DrawingCanvasView.swift in Sources */,
 				1F76108BDF5C5CCB82999ADE /* FreeDrawView.swift in Sources */,
 				9AE51E094DA4F320AA654219 /* GalleryView.swift in Sources */,
 				79AADB65626ED94A15BA31FA /* Haptics.swift in Sources */,
 				8733A74E81449AC59911BC76 /* HomeView.swift in Sources */,
-				530A0B9187BCF75EF4CEE99F /* Lesson.swift in Sources */,
-				1C5E7B660992D242D0F04B2B /* LessonLibrary.swift in Sources */,
-				DD5902FE3BD0E4857ED9BCCF /* LessonView.swift in Sources */,
 				D40FC9AC6D068474A177DBB7 /* LittleArtistApp.swift in Sources */,
 				1CD900B57763E0355457070F /* Palette.swift in Sources */,
 				0858FDBF6913E98C16140F6F /* ParentGate.swift in Sources */,
-				CA58F951CD86DF8819C097D1 /* RewardState.swift in Sources */,
 				18689393C77E6C1C2A7CEB96 /* RootView.swift in Sources */,
+				101289FF8DA26B959AB7361D /* SVGRenderer.swift in Sources */,
 				65F8AB2050160568DE827041 /* SavedDrawing.swift in Sources */,
+				6B7C5D80201E6159293E769D /* Secrets.swift in Sources */,
 				06D833A3C8BD2C9D3D2B2C42 /* SettingsView.swift in Sources */,
 				1C43CA6278BB534EFF84D3C8 /* SoundPlayer.swift in Sources */,
-				19D93072FD52FCEDCF05CCF8 /* StickerBookView.swift in Sources */,
 				D77029AF72E02AC3D80B4FAE /* Stroke.swift in Sources */,
 				26192723ABDEC67BD35D3FEF /* StrokeCanvas.swift in Sources */,
-				CD69BAC63B05D385EB04301A /* StrokePath.swift in Sources */,
-				B62601D5803CD12D45F8C5DF /* TraceCanvasView.swift in Sources */,
-				964B174C65D03DD0B0FF29F4 /* TraceEngine.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -426,6 +394,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -517,6 +486,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;

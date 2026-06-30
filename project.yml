@@ -22,11 +22,6 @@ targets:
     deploymentTarget: "17.0"
     sources:
       - path: LittleArtist
-        excludes:
-          - "Lessons/Resources/lessons"
-      - path: LittleArtist/Lessons/Resources/lessons
-        type: folder
-        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.sszpakdev.littleartist.app
@@ -38,6 +33,7 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: "NO"
 
   LittleArtistTests:
     type: bundle.unit-test

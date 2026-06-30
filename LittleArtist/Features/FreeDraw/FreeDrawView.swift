@@ -7,7 +7,7 @@ struct FreeDrawView: View {
     @Environment(\.modelContext) private var modelContext
 
     @State private var strokes: [Stroke] = []
-    @State private var color: Color = Palette.crayons[4]
+    @State private var color: Color = Palette.crayons[8]
     @State private var canvasSize: CGSize = .zero
     @State private var justSaved = false
 
@@ -30,6 +30,7 @@ struct FreeDrawView: View {
                        onClear: { strokes.removeAll() })
         }
         .background(Palette.paper.ignoresSafeArea())
+        .disableSwipeBack()
         .navigationTitle("Free draw")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

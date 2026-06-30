@@ -6,6 +6,36 @@
     "pch" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist-primary-Bridging-header.pch",
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtist-primary.swiftdeps"
   },
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/API/AnthropicClient.swift" : {
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.dia",
+    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.o",
+    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.bc",
+    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.o",
+    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient.swiftdeps",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/AnthropicClient~partial.swiftmodule"
+  },
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/API/SVGRenderer.swift" : {
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.dia",
+    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.o",
+    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.bc",
+    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.o",
+    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer.swiftdeps",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SVGRenderer~partial.swiftmodule"
+  },
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/API/Secrets.swift" : {
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.dia",
+    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.o",
+    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.bc",
+    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.o",
+    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets.swiftdeps",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Secrets~partial.swiftmodule"
+  },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/App/LittleArtistApp.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtistApp.swiftconstvalues",
     "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LittleArtistApp.d",
@@ -35,6 +65,16 @@
     "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ContentUnavailablePlaceholder.o",
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ContentUnavailablePlaceholder.swiftdeps",
     "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ContentUnavailablePlaceholder~partial.swiftmodule"
+  },
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Design/DisableSwipeBack.swift" : {
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.dia",
+    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.o",
+    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.bc",
+    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.o",
+    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack.swiftdeps",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/DisableSwipeBack~partial.swiftmodule"
   },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Design/Palette.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Palette.swiftconstvalues",
@@ -76,6 +116,26 @@
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokeCanvas.swiftdeps",
     "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokeCanvas~partial.swiftmodule"
   },
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Coloring/ColoringSheetPickerView.swift" : {
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.dia",
+    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.o",
+    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.bc",
+    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.o",
+    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView.swiftdeps",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringSheetPickerView~partial.swiftmodule"
+  },
+  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Coloring/ColoringView.swift" : {
+    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.swiftconstvalues",
+    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.d",
+    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.dia",
+    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.o",
+    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.bc",
+    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.o",
+    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView.swiftdeps",
+    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ColoringView~partial.swiftmodule"
+  },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/FreeDraw/FreeDrawView.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/FreeDrawView.swiftconstvalues",
     "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/FreeDrawView.d",
@@ -106,46 +166,6 @@
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/HomeView.swiftdeps",
     "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
   },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Lesson/LessonView.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonView~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Lesson/TraceCanvasView.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceCanvasView~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Lesson/TraceEngine.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/TraceEngine~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Rewards/StickerBookView.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StickerBookView~partial.swiftmodule"
-  },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Features/Settings/SettingsView.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
     "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SettingsView.d",
@@ -155,16 +175,6 @@
     "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SettingsView.o",
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SettingsView.swiftdeps",
     "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Feedback/CelebrationView.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/CelebrationView~partial.swiftmodule"
   },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Feedback/Haptics.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Haptics.swiftconstvalues",
@@ -186,36 +196,6 @@
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SoundPlayer.swiftdeps",
     "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SoundPlayer~partial.swiftmodule"
   },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Lessons/LessonLibrary.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/LessonLibrary~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Models/Lesson.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/Lesson~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Models/RewardState.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/RewardState~partial.swiftmodule"
-  },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Models/SavedDrawing.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SavedDrawing.swiftconstvalues",
     "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SavedDrawing.d",
@@ -225,16 +205,6 @@
     "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SavedDrawing.o",
     "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SavedDrawing.swiftdeps",
     "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/SavedDrawing~partial.swiftmodule"
-  },
-  "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Models/StrokePath.swift" : {
-    "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.swiftconstvalues",
-    "dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.d",
-    "diagnostics" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.dia",
-    "index-unit-output-path" : "/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.o",
-    "llvm-bc" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.bc",
-    "object" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.o",
-    "swift-dependencies" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath.swiftdeps",
-    "swiftmodule" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/StrokePath~partial.swiftmodule"
   },
   "/Users/stephenszpak/workspace-2026/codies-artbook/LittleArtist/Safety/ParentGate.swift" : {
     "const-values" : "/Users/stephenszpak/workspace-2026/codies-artbook/build/Build/Intermediates.noindex/LittleArtist.build/Debug-iphonesimulator/LittleArtist.build/Objects-normal/arm64/ParentGate.swiftconstvalues",

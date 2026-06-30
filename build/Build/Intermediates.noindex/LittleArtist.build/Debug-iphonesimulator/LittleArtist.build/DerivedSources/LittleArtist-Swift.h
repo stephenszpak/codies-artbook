@@ -348,7 +348,9 @@ extern "C" {
 #endif
 @import CoreFoundation;
 @import Foundation;
+@import ObjectiveC;
 @import UIKit;
+@import WebKit;
 #endif
 
 #endif // defined(__OBJC__)
@@ -385,6 +387,17 @@ SWIFT_CLASS("_TtC12LittleArtist13DrawingUIView")
 - (void)drawRect:(CGRect)rect;
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class WKWebView;
+@class WKNavigation;
+/// Renders an SVG string to a UIImage by loading it into an offscreen WKWebView and
+/// snapshotting it. Must be called on the main actor.
+SWIFT_CLASS("_TtC12LittleArtist11SVGRenderer")
+@interface SVGRenderer : NSObject <WKNavigationDelegate>
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+- (void)webView:(WKWebView * _Nonnull)webView didFinishNavigation:(WKNavigation * _Null_unspecified)navigation;
+- (void)webView:(WKWebView * _Nonnull)webView didFailNavigation:(WKNavigation * _Null_unspecified)navigation withError:(NSError * _Nonnull)error;
 @end
 
 #endif // defined(__OBJC__)
